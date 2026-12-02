@@ -1,4 +1,7 @@
 idrett,kamp,start,marked,utfall,bookmaker,odds,fair_odds,median_andre,ev_pct,kilde,kelly_innsats,flagg
-soccer_epl,Liverpool – Sunderland,2026-12-02T19:30:00Z,h2h,Liverpool,gtbets,1.38,1.328,1.3,3.9,skarp:pinnacle,25.68,
-soccer_epl,Manchester City – Leeds United,2026-12-02T19:30:00Z,h2h,Leeds United,unibet_se,5.4,5.219,4.8,3.47,skarp:pinnacle,1.97,
-soccer_epl,Manchester City – Leeds United,2026-12-02T19:30:00Z,h2h,Leeds United,unibet_nl,5.4,5.219,4.8,3.47,skarp:pinnacle,1.97,
+soccer_epl,Bournemouth – Brighton and Hove Albion,2026-12-02T20:15:00Z,h2h,Draw,unibet_nl,3.9,3.69,3.565,5.7,skarp:pinnacle,4.92,
+soccer_epl,Bournemouth – Brighton and Hove Albion,2026-12-02T20:15:00Z,h2h,Draw,unibet_se,3.9,3.69,3.565,5.7,skarp:pinnacle,4.92,
+soccer_epl,Manchester City – Leeds United,2026-12-02T19:30:00Z,h2h,Leeds United,unibet_se,5.3,5.106,4.75,3.8,skarp:pinnacle,2.21,
+soccer_epl,Manchester City – Leeds United,2026-12-02T19:30:00Z,h2h,Leeds United,unibet_nl,5.3,5.106,4.75,3.8,skarp:pinnacle,2.21,
+soccer_epl,Chelsea – Crystal Palace,2026-12-02T19:30:00Z,h2h,Draw,unibet_se,4.75,4.59,4.38,3.5,skarp:pinnacle,2.33,
+soccer_epl,Chelsea – Crystal Palace,2026-12-02T19:30:00Z,h2h,Draw,unibet_nl,4.75,4.59,4.38,3.5,skarp:pinnacle,2.33,
