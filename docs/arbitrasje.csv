@@ -1,4 +1,9 @@
 gevinst_pct,idrett,kamp,start,marked,utfall,odds,bookmaker,innsats,flagg
-0.48,soccer_epl,Manchester City – Hull City,2026-12-19T15:00:00Z,h2h,Draw,7.5,coolbet,133.97,
-0.48,soccer_epl,Manchester City – Hull City,2026-12-19T15:00:00Z,h2h,Hull City,12.4,onexbet,81.03,
-0.48,soccer_epl,Manchester City – Hull City,2026-12-19T15:00:00Z,h2h,Manchester City,1.28,coral,785.0,
+0.3,soccer_epl,Manchester City – Hull City,2026-12-19T15:00:00Z,h2h,Draw,7.4,coolbet,135.54,
+0.3,soccer_epl,Manchester City – Hull City,2026-12-19T15:00:00Z,h2h,Hull City,12.4,onexbet,80.89,
+0.3,soccer_epl,Manchester City – Hull City,2026-12-19T15:00:00Z,h2h,Manchester City,1.28,coral,783.58,
+0.07,soccer_epl,Arsenal – Manchester United,2026-12-20T16:30:00Z,h2h,Arsenal,1.41,onexbet,709.73,
+0.07,soccer_epl,Arsenal – Manchester United,2026-12-20T16:30:00Z,h2h,Draw,5.8,unibet_se,172.54,
+0.07,soccer_epl,Arsenal – Manchester United,2026-12-20T16:30:00Z,h2h,Manchester United,8.5,unibet_se,117.73,
+0.02,soccer_epl,Arsenal – Manchester United,2026-12-20T16:30:00Z,totals,Over 3.5,2.3,unibet_se,434.89,
+0.02,soccer_epl,Arsenal – Manchester United,2026-12-20T16:30:00Z,totals,Under 3.5,1.77,onexbet,565.11,
