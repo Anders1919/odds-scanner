@@ -1,4 +1,7 @@
 gevinst_pct,idrett,kamp,start,marked,utfall,odds,bookmaker,innsats,flagg
+0.5,soccer_epl,Sunderland – Crystal Palace,2026-12-20T14:00:00Z,h2h,Crystal Palace,3.2,unibet_se,314.06,
+0.5,soccer_epl,Sunderland – Crystal Palace,2026-12-20T14:00:00Z,h2h,Draw,3.5,unibet_se,287.14,
+0.5,soccer_epl,Sunderland – Crystal Palace,2026-12-20T14:00:00Z,h2h,Sunderland,2.52,pinnacle,398.8,
 0.17,soccer_epl,Chelsea – Aston Villa,2026-12-21T20:00:00Z,h2h,Aston Villa,3.65,unibet_se,274.44,
 0.17,soccer_epl,Chelsea – Aston Villa,2026-12-21T20:00:00Z,h2h,Chelsea,2.1,pinnacle,477.0,
 0.17,soccer_epl,Chelsea – Aston Villa,2026-12-21T20:00:00Z,h2h,Draw,4.03,onexbet,248.56,
