@@ -1,4 +1,5 @@
 idrett,kamp,start,marked,utfall,bookmaker,odds,fair_odds,median_andre,ev_pct,kilde,kelly_innsats,flagg
-soccer_epl,Brentford – Crystal Palace,2027-01-02T15:00:00Z,h2h,Brentford,onexbet,1.64,1.588,1.56,3.25,skarp:pinnacle,12.7,
-soccer_epl,Manchester City – Tottenham Hotspur,2027-01-03T16:30:00Z,h2h,Tottenham Hotspur,unibet_se,5.2,5.046,4.6,3.04,skarp:pinnacle,1.81,
-soccer_epl,Manchester City – Tottenham Hotspur,2027-01-03T16:30:00Z,h2h,Tottenham Hotspur,unibet_nl,5.2,5.046,4.6,3.04,skarp:pinnacle,1.81,
+soccer_epl,Manchester City – Tottenham Hotspur,2027-01-03T16:30:00Z,h2h,Tottenham Hotspur,unibet_se,5.2,4.951,4.6,5.03,skarp:pinnacle,3.0,
+soccer_epl,Manchester City – Tottenham Hotspur,2027-01-03T16:30:00Z,h2h,Tottenham Hotspur,unibet_nl,5.2,4.951,4.6,5.03,skarp:pinnacle,3.0,
+soccer_epl,Liverpool – Coventry City,2027-01-02T15:00:00Z,h2h,Coventry City,unibet_se,14.0,13.523,11.06,3.53,skarp:pinnacle,0.68,
+soccer_epl,Liverpool – Coventry City,2027-01-02T15:00:00Z,h2h,Coventry City,unibet_nl,14.0,13.523,11.06,3.53,skarp:pinnacle,0.68,
